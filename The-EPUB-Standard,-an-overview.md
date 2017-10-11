@@ -1,4 +1,4 @@
-The EPUB standard is like the Texas Constitution. Nobody's ever read the whole thing, but you can get a pretty good idea of what's in there by observing how it's been applied in real world situations.
+**The EPUB standard** is like the Texas Constitution. Nobody's ever read the whole thing, but you can get a pretty good idea of what's in there by observing how it's been applied in real world situations.
 
 So, sure, before setting out to build an epub-generating application, I read most of the important stuff in the EPUB standard, but I mostly got the hang of things by dissecting epubs that I downloaded from Project Gutenberg.
 
